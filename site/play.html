@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>게임 실습실 | 텍스트 게임 파이썬</title>
+<meta name="description" content="설치 없이 브라우저에서 텍스트 게임 18개를 실행하고 고쳐 보는 실습실">
+<meta property="og:title" content="게임 실습실 | 텍스트 게임 파이썬">
+<meta property="og:description" content="설치 없이 브라우저에서 텍스트 게임 18개를 실행하고 고쳐 보는 실습실">
+<meta property="og:image" content="https://nabilera1.github.io/training_resource_python_1/assets/site-preview.png">
+<link rel="icon" href="../site/icon.svg" type="image/svg+xml">
+<script>(function(){var t;try{t=localStorage.getItem('textgame22-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../site/style.css">
+</head>
+<body data-root="../" data-page="play">
+<main id="main" class="wrap">
+<div class="head"><h1>게임 실습실</h1><p>수업에서 쓰는 파이썬 코드가 그대로 들어 있습니다. 실행하고, 고치고, 다시 실행해 보세요. 고친 코드는 이 브라우저에 저장됩니다.</p></div>
+<div class="bar"><label>게임 <select id="pick"></select></label><button class="btn" id="run" type="button">실행하기</button><button class="btn line" id="stop" type="button" hidden>멈추기</button><button class="btn line" id="check" type="button">자동 테스트</button><button class="text" id="reset" type="button">처음 코드로</button><button class="text" id="save" type="button">.py 파일로 저장</button></div>
+<div class="lab"><div id="code"></div><div><div id="term"></div>
+<p class="where" id="where"></p>
+<details class="vars" id="vars"><summary>변수 엿보기</summary><p id="peek">게임이 입력을 기다릴 때, 그 순간의 변수 값을 보여 줍니다. 정답도 보이니 게임을 즐긴 뒤에 열어 보세요.</p></details></div></div>
+<section class="task" id="task"></section>
+</main>
+<script src="../site/vendor/highlight.min.js"></script>
+<script src="../site/games.js"></script>
+<script src="../site/common.js"></script>
+<script src="../site/py.js"></script>
+<script src="../site/term.js"></script>
+<script src="../site/play.js"></script>
+</body>
+</html>
