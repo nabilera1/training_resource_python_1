@@ -60,3 +60,5 @@
   - [06-4. 학생 활동지 모음](pages/06-4-worksheets.md)
   - [06-5. 파이썬 문법 요약 카드](pages/06-5-cheatsheet.md)
   - [06-6. 깃허브·위키독스 업로드 안내](pages/06-6-github-wikidocs.md)
+  - [06-7. 더 만들어 볼 게임](pages/06-7-extra-games.md)
+  - [06-8. 브라우저 실습실 활용법](pages/06-8-browser-lab.md)
