@@ -36,7 +36,7 @@
 ## 폴더 구조
 
 ```text
-python_lecture_game_pingpong/
+training_resource_python_1/
 ├── README.md            # 책 소개 (위키독스 책 요약)
 ├── TOC.md               # 위키독스 목차
 ├── pages/               # 위키독스 페이지 (차시별 본문, 정답·해설, 부록)
@@ -53,7 +53,7 @@ python_lecture_game_pingpong/
 ## 빠르게 시작하기
 
 ```bash
-# 전체 내려받기: https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip
+# 전체 내려받기: https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip
 cd source/text_games
 python 01_updown_basic.py
 

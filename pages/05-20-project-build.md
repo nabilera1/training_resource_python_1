@@ -73,7 +73,7 @@ def save_best(score, path="best.txt"):
 2. 확장 예제 중 하나를 우리 게임에 적용해 보세요.
 3. 구현하며 바뀐 설계가 있다면 차트(순서도·구조도)도 함께 고쳐 두세요.
 
-활동지: [ws20-project-build.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws20-project-build.md)
+활동지: [ws20-project-build.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws20-project-build.md)
 
 ## 확인 퀴즈
 
@@ -182,7 +182,7 @@ def save_best(score, path="best.txt"):
 갱신 1회
 ```
 
-정답과 해설은 **[부록] 06-1-20. 20차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-20-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-20. 20차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-20-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -195,11 +195,11 @@ def save_best(score, path="best.txt"):
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `ball.py` | [ball.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/ball.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/ball.py) |
-| 소스코드 `paddle.py` | [paddle.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/paddle.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/paddle.py) |
-| 소스코드 `05_updown_func.py` | [05_updown_func.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/05_updown_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/05_updown_func.py) |
-| 학습용 PPT | [20-project-build.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/20-project-build.pptx) |
-| 학생 활동지 | [ws20-project-build.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws20-project-build.md) |
-| 코딩 테스트 1 정답 코드 | [ch20_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch20_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch20_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch20_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch20_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch20_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `ball.py` | [ball.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/ball.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/ball.py) |
+| 소스코드 `paddle.py` | [paddle.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/paddle.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/paddle.py) |
+| 소스코드 `05_updown_func.py` | [05_updown_func.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/05_updown_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/05_updown_func.py) |
+| 학습용 PPT | [20-project-build.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/20-project-build.pptx) |
+| 학생 활동지 | [ws20-project-build.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws20-project-build.md) |
+| 코딩 테스트 1 정답 코드 | [ch20_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch20_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch20_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch20_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch20_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch20_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

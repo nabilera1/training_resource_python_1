@@ -83,7 +83,7 @@ if p.hp == 0:
 
 **해설** `max(0, ...)`, `min(30, ...)`로 범위를 넘지 않게 막는 것을 **클램프**(clamp)라고 합니다. 패들이 화면 밖으로 못 나가게 하는 원리와 같습니다.
 
-정답 코드 파일: [ch13_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch13_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch13_test1.py)
+정답 코드 파일: [ch13_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch13_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch13_test1.py)
 
 ## 코딩 테스트 2. 두 객체를 따로 관리하기
 
@@ -111,7 +111,7 @@ else:
 
 **해설** 딕셔너리의 값으로 객체를 저장하면 이름으로 객체를 찾아 메서드를 부를 수 있습니다. 같은 클래스의 두 객체가 점수를 **각자** 기억한다는 것이 핵심입니다.
 
-정답 코드 파일: [ch13_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch13_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch13_test2.py)
+정답 코드 파일: [ch13_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch13_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch13_test2.py)
 
 ## 채점 포인트
 

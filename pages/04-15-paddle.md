@@ -77,7 +77,7 @@ x는 패들의 **왼쪽 변** 위치이므로 두께만큼 더 빼야 오른쪽 
 2. Shift를 누르고 있으면 패들이 2배 빠르게 움직이도록 `handle_input`을 고쳐 보세요. (힌트: `pressed[pygame.K_LSHIFT]`)
 3. 패들이 좌우로도 움직이게 하려면 무엇을 추가해야 할까요? 단, 가운데 선을 넘지 못하게!
 
-활동지: [ws15-paddle.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws15-paddle.md)
+활동지: [ws15-paddle.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws15-paddle.md)
 
 ## 확인 퀴즈
 
@@ -173,7 +173,7 @@ UDD
 0 7 10
 ```
 
-정답과 해설은 **[부록] 06-1-15. 15차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-15-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-15. 15차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-15-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -186,10 +186,10 @@ UDD
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `step2_paddle_class.py` | [step2_paddle_class.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/steps/step2_paddle_class.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/steps/step2_paddle_class.py) |
-| 소스코드 `paddle.py` | [paddle.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/paddle.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/paddle.py) |
-| 학습용 PPT | [15-paddle.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/15-paddle.pptx) |
-| 학생 활동지 | [ws15-paddle.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws15-paddle.md) |
-| 코딩 테스트 1 정답 코드 | [ch15_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch15_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch15_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch15_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch15_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch15_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `step2_paddle_class.py` | [step2_paddle_class.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/steps/step2_paddle_class.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/steps/step2_paddle_class.py) |
+| 소스코드 `paddle.py` | [paddle.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/paddle.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/paddle.py) |
+| 학습용 PPT | [15-paddle.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/15-paddle.pptx) |
+| 학생 활동지 | [ws15-paddle.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws15-paddle.md) |
+| 코딩 테스트 1 정답 코드 | [ch15_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch15_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch15_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch15_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch15_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch15_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

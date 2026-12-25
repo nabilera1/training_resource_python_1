@@ -273,7 +273,7 @@ if __name__ == "__main__":
             break
 ```
 
-파일 받기: [09_hangman.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/09_hangman.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/09_hangman.py)
+파일 받기: [09_hangman.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/09_hangman.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/09_hangman.py)
 
 ## 실습 활동
 
@@ -281,7 +281,7 @@ if __name__ == "__main__":
 2. 목숨이 2개 이하일 때 단어의 첫 글자를 힌트로 보여 주는 기능을 추가해 보세요.
 3. 전적을 딕셔너리 `{"win": 0, "lose": 0}`로 바꿔 보세요.
 
-활동지: [ws11-hangman.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws11-hangman.md)
+활동지: [ws11-hangman.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws11-hangman.md)
 
 ## 확인 퀴즈
 
@@ -403,7 +403,7 @@ t e
 진행 중 6
 ```
 
-정답과 해설은 **[부록] 06-1-11. 11차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-11-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-11. 11차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-11-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -416,9 +416,9 @@ t e
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `09_hangman.py` | [09_hangman.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/09_hangman.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/09_hangman.py) |
-| 학습용 PPT | [11-hangman.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/11-hangman.pptx) |
-| 학생 활동지 | [ws11-hangman.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws11-hangman.md) |
-| 코딩 테스트 1 정답 코드 | [ch11_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch11_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch11_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch11_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch11_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch11_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `09_hangman.py` | [09_hangman.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/09_hangman.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/09_hangman.py) |
+| 학습용 PPT | [11-hangman.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/11-hangman.pptx) |
+| 학생 활동지 | [ws11-hangman.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws11-hangman.md) |
+| 코딩 테스트 1 정답 코드 | [ch11_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch11_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch11_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch11_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch11_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch11_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

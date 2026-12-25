@@ -66,7 +66,7 @@ print("=" * 20)
 
 **해설** 같은 문자를 여러 번 출력할 때는 직접 20번 쓰기보다 `"=" * 20`처럼 반복 연산을 쓰면 실수가 줄고 수정도 쉽습니다.
 
-정답 코드 파일: [ch01_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch01_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch01_test1.py)
+정답 코드 파일: [ch01_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch01_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch01_test1.py)
 
 ## 코딩 테스트 2. 플레이어 환영 인사
 
@@ -77,7 +77,7 @@ print(name + "님, 게임을 시작합니다!")
 
 **해설** `input()`으로 받은 값은 문자열이므로 `+`로 다른 문자열과 이어 붙일 수 있습니다. `print(name, "님...")`처럼 쉼표를 쓰면 사이에 공백이 생겨 출력 형식이 달라집니다.
 
-정답 코드 파일: [ch01_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch01_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch01_test2.py)
+정답 코드 파일: [ch01_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch01_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch01_test2.py)
 
 ## 채점 포인트
 

@@ -81,7 +81,7 @@ a, b = map(int, input().split())   # "3 5" → a=3, b=5
 2. `print("3" * 3)`과 `print(3 * 3)`의 결과를 예상한 뒤 실행해 비교해 보세요.
 3. `2 ** 7`의 값을 구하고, 업다운 게임의 기회가 왜 7번인지 추측해 보세요. (힌트: 범위를 매번 절반으로 줄이면? 7번이면 최대 2⁷ − 1 = 127개 중에서 찾을 수 있습니다.)
 
-활동지: [ws02-variables-input.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws02-variables-input.md)
+활동지: [ws02-variables-input.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws02-variables-input.md)
 
 ## 확인 퀴즈
 
@@ -204,7 +204,7 @@ a, b = map(int, input().split())   # "3 5" → a=3, b=5
 60분 0초
 ```
 
-정답과 해설은 **[부록] 06-1-02. 2차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-02-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-02. 2차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-02-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -217,9 +217,9 @@ a, b = map(int, input().split())   # "3 5" → a=3, b=5
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/01_updown_basic.py) |
-| 학습용 PPT | [02-variables-input.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/02-variables-input.pptx) |
-| 학생 활동지 | [ws02-variables-input.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws02-variables-input.md) |
-| 코딩 테스트 1 정답 코드 | [ch02_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch02_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch02_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch02_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch02_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch02_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/01_updown_basic.py) |
+| 학습용 PPT | [02-variables-input.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/02-variables-input.pptx) |
+| 학생 활동지 | [ws02-variables-input.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws02-variables-input.md) |
+| 코딩 테스트 1 정답 코드 | [ch02_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch02_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch02_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch02_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch02_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch02_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

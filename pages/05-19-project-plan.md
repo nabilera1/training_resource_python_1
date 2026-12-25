@@ -81,7 +81,7 @@ print(level["ball_speed"])    # 6  ← 딕셔너리 안의 딕셔너리(중첩)
 2. 핵심 기능 하나의 순서도와 전체 클래스(또는 함수) 구조도를 그리세요.
 3. 테스트 계획을 정상·경계·예외로 3개 이상 미리 적어 두세요.
 
-활동지: [ws19-project-plan.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws19-project-plan.md)
+활동지: [ws19-project-plan.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws19-project-plan.md)
 
 ## 확인 퀴즈
 
@@ -192,7 +192,7 @@ PSWWS
 종료
 ```
 
-정답과 해설은 **[부록] 06-1-19. 19차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-19-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-19. 19차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-19-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -205,10 +205,10 @@ PSWWS
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `game.py` | [game.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/game.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/game.py) |
-| 소스코드 `08_rps_table.py` | [08_rps_table.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/08_rps_table.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/08_rps_table.py) |
-| 학습용 PPT | [19-project-plan.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/19-project-plan.pptx) |
-| 학생 활동지 | [ws19-project-plan.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws19-project-plan.md) |
-| 코딩 테스트 1 정답 코드 | [ch19_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch19_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch19_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch19_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch19_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch19_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `game.py` | [game.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/game.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/game.py) |
+| 소스코드 `08_rps_table.py` | [08_rps_table.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/08_rps_table.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/08_rps_table.py) |
+| 학습용 PPT | [19-project-plan.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/19-project-plan.pptx) |
+| 학생 활동지 | [ws19-project-plan.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws19-project-plan.md) |
+| 코딩 테스트 1 정답 코드 | [ch19_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch19_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch19_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch19_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch19_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch19_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

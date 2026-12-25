@@ -111,7 +111,7 @@ step1에서 한 파일에 모두 적었던 루프를, 핑퐁 완성본에서는 
 2. `clock.tick(60)`을 `clock.tick(10)`으로 바꿔 보고 차이를 설명해 보세요.
 3. `screen.fill(BLACK)`을 지우면 어떤 일이 생기나요? 왜 그럴까요?
 
-활동지: [ws14-pygame-loop.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws14-pygame-loop.md)
+활동지: [ws14-pygame-loop.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws14-pygame-loop.md)
 
 ## 확인 퀴즈
 
@@ -232,7 +232,7 @@ step1에서 한 파일에 모두 적었던 루프를, 핑퐁 완성본에서는 
 20-30
 ```
 
-정답과 해설은 **[부록] 06-1-14. 14차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-14-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-14. 14차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-14-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -245,13 +245,13 @@ step1에서 한 파일에 모두 적었던 루프를, 핑퐁 완성본에서는 
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `step1_game_loop.py` | [step1_game_loop.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/steps/step1_game_loop.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/steps/step1_game_loop.py) |
-| 소스코드 `main.py` | [main.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/main.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/main.py) |
-| 소스코드 `game.py` | [game.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/game.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/game.py) |
-| 소스코드 `constants.py` | [constants.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/constants.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/constants.py) |
-| 소스코드 `requirements.txt` | [requirements.txt 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/requirements.txt) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/requirements.txt) |
-| 학습용 PPT | [14-pygame-loop.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/14-pygame-loop.pptx) |
-| 학생 활동지 | [ws14-pygame-loop.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws14-pygame-loop.md) |
-| 코딩 테스트 1 정답 코드 | [ch14_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch14_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch14_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch14_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch14_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch14_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `step1_game_loop.py` | [step1_game_loop.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/steps/step1_game_loop.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/steps/step1_game_loop.py) |
+| 소스코드 `main.py` | [main.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/main.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/main.py) |
+| 소스코드 `game.py` | [game.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/game.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/game.py) |
+| 소스코드 `constants.py` | [constants.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/constants.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/constants.py) |
+| 소스코드 `requirements.txt` | [requirements.txt 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/requirements.txt) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/requirements.txt) |
+| 학습용 PPT | [14-pygame-loop.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/14-pygame-loop.pptx) |
+| 학생 활동지 | [ws14-pygame-loop.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws14-pygame-loop.md) |
+| 코딩 테스트 1 정답 코드 | [ch14_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch14_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch14_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch14_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch14_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch14_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

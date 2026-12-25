@@ -80,7 +80,7 @@ else:
 
 **해설** 세 가지 경우가 서로 겹치지 않으므로 if–elif–else 한 묶음으로 처리합니다.
 
-정답 코드 파일: [ch03_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch03_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch03_test1.py)
+정답 코드 파일: [ch03_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch03_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch03_test1.py)
 
 ## 코딩 테스트 2. 가위바위보 한 판 판정
 
@@ -98,7 +98,7 @@ else:
 
 **해설** if를 9번 쓰는 대신 (나 - 컴퓨터) % 3 이 0, 1, 2 중 무엇인지로 판정합니다. 규칙의 **패턴**을 찾아 수식으로 표현한 것입니다.
 
-정답 코드 파일: [ch03_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch03_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch03_test2.py)
+정답 코드 파일: [ch03_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch03_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch03_test2.py)
 
 ## 채점 포인트
 

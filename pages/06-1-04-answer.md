@@ -76,7 +76,7 @@ print(total)
 
 **해설** 반복 변수 i를 1씩 늘려 조건 `i <= n`이 거짓이 되면 반복이 끝납니다. `i += 1`이 없으면 무한 반복입니다.
 
-정답 코드 파일: [ch04_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch04_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch04_test1.py)
+정답 코드 파일: [ch04_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch04_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch04_test1.py)
 
 ## 코딩 테스트 2. 업다운 기록 판정기
 
@@ -100,7 +100,7 @@ else:
 
 **해설** 정답을 맞히면 `break`로 나가므로 남은 입력은 읽지 않습니다. `while ~ else`로 '끝까지 못 맞힌 경우'만 깔끔하게 처리했습니다.
 
-정답 코드 파일: [ch04_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch04_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch04_test2.py)
+정답 코드 파일: [ch04_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch04_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch04_test2.py)
 
 ## 채점 포인트
 

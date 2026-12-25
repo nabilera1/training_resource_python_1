@@ -71,7 +71,7 @@ print(y)
 
 **해설** 게임 루프의 (2) 업데이트 단계를 n번 반복한 것과 같습니다. 매 프레임마다 경계 검사를 해야 화면 밖으로 나가지 않습니다.
 
-정답 코드 파일: [ch14_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch14_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch14_test1.py)
+정답 코드 파일: [ch14_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch14_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch14_test1.py)
 
 ## 코딩 테스트 2. 가운데 점선 좌표 만들기
 
@@ -85,7 +85,7 @@ while y < H:
 
 **해설** 실제 게임 코드의 `while y < SCREEN_HEIGHT:` 반복과 똑같은 알고리즘입니다. 그래픽 코드도 결국 좌표를 계산하는 반복문입니다.
 
-정답 코드 파일: [ch14_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch14_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch14_test2.py)
+정답 코드 파일: [ch14_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch14_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch14_test2.py)
 
 ## 채점 포인트
 

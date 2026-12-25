@@ -70,7 +70,7 @@ print(f"공 속도 {ball_speed}, AI 속도 {ai_speed}")
 
 **해설** 설정을 딕셔너리로 묶으면 난이도를 추가할 때 데이터 한 줄만 늘리면 됩니다. 없는 키를 미리 검사해 KeyError를 막았습니다.
 
-정답 코드 파일: [ch19_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch19_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch19_test1.py)
+정답 코드 파일: [ch19_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch19_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch19_test1.py)
 
 ## 코딩 테스트 2. 게임 상태 전환기
 
@@ -91,7 +91,7 @@ for cmd in input().strip():
 
 **해설** (현재 상태, 명령) 튜플을 키로 하는 딕셔너리로 상태 전환표를 만들었습니다. if 문을 잔뜩 쓰는 대신 **규칙을 데이터로** 적는 9차시의 아이디어를 다시 사용했습니다.
 
-정답 코드 파일: [ch19_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch19_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch19_test2.py)
+정답 코드 파일: [ch19_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch19_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch19_test2.py)
 
 ## 채점 포인트
 

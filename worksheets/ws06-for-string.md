@@ -64,4 +64,4 @@ ______________________________________________
 웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)  
 블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)
 
-학습 자료: [위키독스 본문](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/02-06-for-string.md) · PPT: [06-for-string.pptx](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/06-for-string.pptx)
+학습 자료: [위키독스 본문](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/02-06-for-string.md) · PPT: [06-for-string.pptx](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/06-for-string.pptx)

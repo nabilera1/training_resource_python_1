@@ -349,7 +349,7 @@ if __name__ == "__main__":
         print("\n게임을 중단했습니다.")
 ```
 
-파일 받기: [10_dungeon.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/10_dungeon.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/10_dungeon.py)
+파일 받기: [10_dungeon.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/10_dungeon.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/10_dungeon.py)
 
 ## 실습 활동
 
@@ -357,7 +357,7 @@ if __name__ == "__main__":
 2. `SIZE`를 9로 키워 보세요. 어떤 부분이 자동으로 함께 바뀌나요?
 3. 종이에 5 × 5 미로를 그리고, BFS로 각 칸의 거리 숫자를 직접 적어 보세요.
 
-활동지: [ws12-dungeon-bfs.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws12-dungeon-bfs.md)
+활동지: [ws12-dungeon-bfs.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws12-dungeon-bfs.md)
 
 ## 확인 퀴즈
 
@@ -474,7 +474,7 @@ wadd
 -1
 ```
 
-정답과 해설은 **[부록] 06-1-12. 12차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-12-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-12. 12차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-12-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -487,9 +487,9 @@ wadd
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `10_dungeon.py` | [10_dungeon.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/10_dungeon.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/10_dungeon.py) |
-| 학습용 PPT | [12-dungeon-bfs.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/12-dungeon-bfs.pptx) |
-| 학생 활동지 | [ws12-dungeon-bfs.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws12-dungeon-bfs.md) |
-| 코딩 테스트 1 정답 코드 | [ch12_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch12_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch12_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch12_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch12_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch12_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `10_dungeon.py` | [10_dungeon.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/10_dungeon.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/10_dungeon.py) |
+| 학습용 PPT | [12-dungeon-bfs.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/12-dungeon-bfs.pptx) |
+| 학생 활동지 | [ws12-dungeon-bfs.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws12-dungeon-bfs.md) |
+| 코딩 테스트 1 정답 코드 | [ch12_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch12_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch12_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch12_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch12_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch12_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

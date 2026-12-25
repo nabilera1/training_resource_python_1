@@ -75,7 +75,7 @@ for _ in range(int(input())):
 
 **해설** 검사 순서가 중요합니다. strip → isdigit → int → 범위 순서로 해야 `int()`에서 ValueError가 나지 않습니다. 빈 문자열의 `isdigit()`은 False입니다. 참고로 `isdigit()`은 ①, ² 같은 특수 숫자도 True라서 `int()`에서 오류가 날 수 있습니다. 더 엄격하게 검사하려면 `isdecimal()`을 쓰거나 `try–except`를 함께 씁니다.
 
-정답 코드 파일: [ch18_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch18_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch18_test1.py)
+정답 코드 파일: [ch18_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch18_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch18_test1.py)
 
 ## 코딩 테스트 2. 안전한 나눗셈 계산기
 
@@ -92,7 +92,7 @@ for _ in range(int(input())):
 
 **해설** except를 여러 개 두어 오류 종류별로 다르게 처리할 수 있습니다. `-9 // 2`는 -4.5보다 작거나 같은 가장 큰 정수인 -5입니다(내림).
 
-정답 코드 파일: [ch18_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch18_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch18_test2.py)
+정답 코드 파일: [ch18_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch18_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch18_test2.py)
 
 ## 채점 포인트
 

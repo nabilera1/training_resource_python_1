@@ -78,7 +78,7 @@ for _ in range(n):
 
 **해설** 판정 로직을 함수로 분리하면 입력 방식이 바뀌어도(키보드, 파일, 자동 테스트) 함수는 그대로 재사용할 수 있습니다.
 
-정답 코드 파일: [ch08_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch08_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch08_test1.py)
+정답 코드 파일: [ch08_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch08_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch08_test1.py)
 
 ## 코딩 테스트 2. 입력 검사 함수
 
@@ -96,7 +96,7 @@ for _ in range(n):
 
 **해설** 숫자인지 먼저 검사한 뒤 int로 바꿔야 `int("abc")` 오류가 나지 않습니다. 검사 순서도 알고리즘의 일부입니다. 18차시에서는 이 함수를 공백 제거까지 하는 `parse_guess()`로 발전시킵니다.
 
-정답 코드 파일: [ch08_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch08_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch08_test2.py)
+정답 코드 파일: [ch08_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch08_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch08_test2.py)
 
 ## 채점 포인트
 

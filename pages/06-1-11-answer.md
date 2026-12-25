@@ -66,7 +66,7 @@ print(" ".join(ch if ch in guessed else "_" for ch in word))
 
 **해설** 같은 글자가 여러 번 나와도(loop의 o) 한 번 맞히면 모두 보입니다. 각 글자를 따로 검사하기 때문입니다.
 
-정답 코드 파일: [ch11_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch11_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch11_test1.py)
+정답 코드 파일: [ch11_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch11_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch11_test1.py)
 
 ## 코딩 테스트 2. 행맨 한 판 시뮬레이션
 
@@ -91,7 +91,7 @@ print(result if result else f"진행 중 {lives}")
 
 **해설** 매 글자마다 '목숨이 0인가?'와 '모두 맞혔나?'를 검사합니다. 결과를 변수에 담아 두고 마지막에 한 번 출력하면 종료 경우가 여러 개여도 깔끔합니다.
 
-정답 코드 파일: [ch11_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch11_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch11_test2.py)
+정답 코드 파일: [ch11_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch11_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch11_test2.py)
 
 ## 채점 포인트
 

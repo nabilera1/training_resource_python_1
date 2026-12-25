@@ -68,7 +68,7 @@ print(a % b)
 
 **해설** `input().split()`은 공백으로 나눈 문자열 리스트를 만들고, `map(int, ...)`는 각각을 정수로 바꿉니다.
 
-정답 코드 파일: [ch02_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch02_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch02_test1.py)
+정답 코드 파일: [ch02_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch02_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch02_test1.py)
 
 ## 코딩 테스트 2. 플레이 시간 변환
 
@@ -79,7 +79,7 @@ print(f"{sec // 60}분 {sec % 60}초")
 
 **해설** 60으로 나눈 몫이 분, 나머지가 초입니다. f-문자열 `f"{식}"`을 쓰면 계산 결과를 문자열 안에 바로 넣을 수 있습니다.
 
-정답 코드 파일: [ch02_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch02_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch02_test2.py)
+정답 코드 파일: [ch02_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch02_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch02_test2.py)
 
 ## 채점 포인트
 

@@ -71,7 +71,7 @@ print(f"{strike}S {ball}B")
 
 **해설** 문자열도 인덱싱과 `in`을 쓸 수 있으므로 굳이 리스트로 바꾸지 않아도 됩니다.
 
-정답 코드 파일: [ch06_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch06_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch06_test1.py)
+정답 코드 파일: [ch06_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch06_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch06_test1.py)
 
 ## 코딩 테스트 2. 자릿수 합과 거꾸로 읽기
 
@@ -86,7 +86,7 @@ print(s[::-1])
 
 **해설** for 문으로 글자를 하나씩 꺼내 int로 바꿔 더합니다. 슬라이싱 `[::-1]`은 간격 -1, 즉 뒤에서부터 읽기입니다.
 
-정답 코드 파일: [ch06_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch06_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch06_test2.py)
+정답 코드 파일: [ch06_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch06_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch06_test2.py)
 
 ## 채점 포인트
 

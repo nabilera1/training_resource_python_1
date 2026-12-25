@@ -80,7 +80,7 @@ print(f"결과: {strike}S {ball}B")         # 결과: 1S 1B
 2. 자릿수를 4자리로 바꾸려면 어느 부분을 고쳐야 할까요? 숫자 3을 변수 `DIGITS`로 바꿔 보세요.
 3. 구구단 7단을 for 문으로 출력해 보세요.
 
-활동지: [ws06-for-string.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws06-for-string.md)
+활동지: [ws06-for-string.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws06-for-string.md)
 
 ## 확인 퀴즈
 
@@ -199,7 +199,7 @@ print(f"결과: {strike}S {ball}B")         # 결과: 1S 1B
 7009
 ```
 
-정답과 해설은 **[부록] 06-1-06. 6차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-06-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-06. 6차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-06-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -212,9 +212,9 @@ print(f"결과: {strike}S {ball}B")         # 결과: 1S 1B
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `03_baseball_basic.py` | [03_baseball_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/03_baseball_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/03_baseball_basic.py) |
-| 학습용 PPT | [06-for-string.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/06-for-string.pptx) |
-| 학생 활동지 | [ws06-for-string.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws06-for-string.md) |
-| 코딩 테스트 1 정답 코드 | [ch06_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch06_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch06_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch06_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch06_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch06_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `03_baseball_basic.py` | [03_baseball_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/03_baseball_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/03_baseball_basic.py) |
+| 학습용 PPT | [06-for-string.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/06-for-string.pptx) |
+| 학생 활동지 | [ws06-for-string.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws06-for-string.md) |
+| 코딩 테스트 1 정답 코드 | [ch06_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch06_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch06_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch06_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch06_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch06_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

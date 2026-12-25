@@ -68,7 +68,7 @@ for name, value in count.items():
 
 **해설** 딕셔너리는 넣은 순서를 기억하므로 처음 만든 순서(가위, 바위, 보)대로 출력됩니다.
 
-정답 코드 파일: [ch09_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch09_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch09_test1.py)
+정답 코드 파일: [ch09_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch09_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch09_test1.py)
 
 ## 코딩 테스트 2. 딕셔너리 판정으로 먼저 2승
 
@@ -93,7 +93,7 @@ print(f"나 {score['win']} : {score['lose']} 컴퓨터")
 
 **해설** 조건 표현식으로 고른 문자열("win"/"lose")을 바로 키로 사용했습니다. 2승이 나오면 break로 남은 입력을 읽지 않습니다.
 
-정답 코드 파일: [ch09_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch09_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch09_test2.py)
+정답 코드 파일: [ch09_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch09_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch09_test2.py)
 
 ## 채점 포인트
 

@@ -64,7 +64,7 @@
 2. 갤러리 워크에서 다른 모둠 게임 3개 이상을 평가하세요.
 3. 프로젝트 성찰지를 작성하고, 최종 산출물(.py, 활동지, AI 활용 기록, 차트)을 제출하세요.
 
-활동지: [ws22-share-reflect.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws22-share-reflect.md)
+활동지: [ws22-share-reflect.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws22-share-reflect.md)
 
 ## 확인 퀴즈
 
@@ -154,7 +154,7 @@ red 3
 blue 1
 ```
 
-정답과 해설은 **[부록] 06-1-22. 22차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-22-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-22. 22차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-22-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -167,8 +167,8 @@ blue 1
 
 | 자료 | 링크 |
 | --- | --- |
-| 학습용 PPT | [22-share-reflect.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/22-share-reflect.pptx) |
-| 학생 활동지 | [ws22-share-reflect.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws22-share-reflect.md) |
-| 코딩 테스트 1 정답 코드 | [ch22_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch22_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch22_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch22_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch22_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch22_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 학습용 PPT | [22-share-reflect.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/22-share-reflect.pptx) |
+| 학생 활동지 | [ws22-share-reflect.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws22-share-reflect.md) |
+| 코딩 테스트 1 정답 코드 | [ch22_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch22_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch22_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch22_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch22_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch22_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

@@ -89,7 +89,7 @@ print("최종 승리!" if me == 2 else "아쉽게 패배...")
 2. 내가 낸 선택을 모두 리스트 `my_picks`에 기록하고, 게임이 끝나면 출력해 보세요.
 3. 선택지에 '도마뱀', '스팍'을 추가한 5가지 가위바위보는 `% 5`로 판정할 수 있을까요? 모둠별로 토의해 보세요.
 
-활동지: [ws05-list-random.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws05-list-random.md)
+활동지: [ws05-list-random.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws05-list-random.md)
 
 ## 확인 퀴즈
 
@@ -190,7 +190,7 @@ print("최종 승리!" if me == 2 else "아쉽게 패배...")
 2승 1패 1무
 ```
 
-정답과 해설은 **[부록] 06-1-05. 5차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-05-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-05. 5차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-05-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -203,9 +203,9 @@ print("최종 승리!" if me == 2 else "아쉽게 패배...")
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `02_rps_basic.py` | [02_rps_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/02_rps_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/02_rps_basic.py) |
-| 학습용 PPT | [05-list-random.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/05-list-random.pptx) |
-| 학생 활동지 | [ws05-list-random.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws05-list-random.md) |
-| 코딩 테스트 1 정답 코드 | [ch05_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch05_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch05_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch05_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch05_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch05_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `02_rps_basic.py` | [02_rps_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/02_rps_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/02_rps_basic.py) |
+| 학습용 PPT | [05-list-random.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/05-list-random.pptx) |
+| 학생 활동지 | [ws05-list-random.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws05-list-random.md) |
+| 코딩 테스트 1 정답 코드 | [ch05_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch05_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch05_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch05_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch05_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch05_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

@@ -72,7 +72,7 @@ print(r, c)
 
 **해설** 새 위치를 먼저 계산(nr, nc)하고, 갈 수 있을 때만 실제 위치를 바꿉니다. 첫 번째 예에서 w는 지도 밖이라 무시되고, 나머지 명령으로 (2, 2)에 도착합니다.
 
-정답 코드 파일: [ch12_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch12_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch12_test1.py)
+정답 코드 파일: [ch12_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch12_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch12_test1.py)
 
 ## 코딩 테스트 2. BFS 최단 거리
 
@@ -96,7 +96,7 @@ print(dist[R - 1][C - 1])
 
 **해설** 게임 코드의 `seen` 집합 대신 **거리 표**(2차원 리스트)를 써서 '방문 여부'와 '거리'를 함께 기록했습니다. 이웃 칸의 거리 = 현재 칸 거리 + 1.
 
-정답 코드 파일: [ch12_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch12_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch12_test2.py)
+정답 코드 파일: [ch12_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch12_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch12_test2.py)
 
 ## 채점 포인트
 

@@ -98,7 +98,7 @@ main.py ──▶ Game()  ──▶ run()  : 게임 루프
 2. 득점할 때마다 화면 가운데에 `왼쪽 득점!` 문구가 잠깐 보이게 해 보세요.
 3. 핑퐁 게임의 클래스 구조도를 활동지에 그려 보세요. (어떤 객체가 어떤 객체를 가지고 있는가?)
 
-활동지: [ws17-scoreboard-game.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws17-scoreboard-game.md)
+활동지: [ws17-scoreboard-game.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws17-scoreboard-game.md)
 
 ## 확인 퀴즈
 
@@ -211,7 +211,7 @@ LRLR
 334
 ```
 
-정답과 해설은 **[부록] 06-1-17. 17차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-17-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-17. 17차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-17-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -224,11 +224,11 @@ LRLR
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `scoreboard.py` | [scoreboard.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/scoreboard.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/scoreboard.py) |
-| 소스코드 `game.py` | [game.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/game.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/game.py) |
-| 소스코드 `main.py` | [main.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/main.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/main.py) |
-| 학습용 PPT | [17-scoreboard-game.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/17-scoreboard-game.pptx) |
-| 학생 활동지 | [ws17-scoreboard-game.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws17-scoreboard-game.md) |
-| 코딩 테스트 1 정답 코드 | [ch17_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch17_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch17_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch17_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch17_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch17_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `scoreboard.py` | [scoreboard.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/scoreboard.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/scoreboard.py) |
+| 소스코드 `game.py` | [game.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/game.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/game.py) |
+| 소스코드 `main.py` | [main.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/main.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/main.py) |
+| 학습용 PPT | [17-scoreboard-game.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/17-scoreboard-game.pptx) |
+| 학생 활동지 | [ws17-scoreboard-game.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws17-scoreboard-game.md) |
+| 코딩 테스트 1 정답 코드 | [ch17_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch17_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch17_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch17_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch17_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch17_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |
