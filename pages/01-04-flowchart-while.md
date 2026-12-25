@@ -90,7 +90,7 @@ else:
 2. 기회를 10번, 범위를 1~1000으로 바꿔 보세요. 이진 탐색으로 최대 몇 번이면 맞힐 수 있을까요?
 3. `chance -= 1`을 지우면 어떤 일이 생기는지 예상하고 확인해 보세요. 이어서 `break`도 주석 처리하면 어떻게 될까요? (멈추지 않으면 Ctrl + C)
 
-활동지: [ws04-flowchart-while.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws04-flowchart-while.md)
+활동지: [ws04-flowchart-while.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws04-flowchart-while.md)
 
 ## 확인 퀴즈
 
@@ -214,7 +214,7 @@ DOWN
 실패! 정답은 10
 ```
 
-정답과 해설은 **[부록] 06-1-04. 4차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-04-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-04. 4차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-04-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -227,9 +227,9 @@ DOWN
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/01_updown_basic.py) |
-| 학습용 PPT | [04-flowchart-while.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/04-flowchart-while.pptx) |
-| 학생 활동지 | [ws04-flowchart-while.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws04-flowchart-while.md) |
-| 코딩 테스트 1 정답 코드 | [ch04_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch04_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch04_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch04_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch04_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch04_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/01_updown_basic.py) |
+| 학습용 PPT | [04-flowchart-while.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/04-flowchart-while.pptx) |
+| 학생 활동지 | [ws04-flowchart-while.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws04-flowchart-while.md) |
+| 코딩 테스트 1 정답 코드 | [ch04_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch04_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch04_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch04_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch04_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch04_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

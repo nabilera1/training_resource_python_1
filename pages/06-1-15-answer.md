@@ -73,7 +73,7 @@ print(*[clamp(v, low, high) for v in values])
 
 **해설** `max(low, min(value, high))` 한 줄로도 쓸 수 있습니다. 게임에서 '범위 안에 가두기'는 매우 자주 쓰는 패턴입니다.
 
-정답 코드 파일: [ch15_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch15_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch15_test1.py)
+정답 코드 파일: [ch15_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch15_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch15_test1.py)
 
 ## 코딩 테스트 2. 패들 이동 기록
 
@@ -93,7 +93,7 @@ print(*result)
 
 **해설** 실제 `handle_input`처럼 위·아래를 **각각 if로** 검사하므로 둘 다 누르면(B) 제자리입니다. 매 프레임 이동 뒤에 경계를 검사합니다.
 
-정답 코드 파일: [ch15_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch15_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch15_test2.py)
+정답 코드 파일: [ch15_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch15_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch15_test2.py)
 
 ## 채점 포인트
 

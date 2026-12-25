@@ -59,6 +59,10 @@ ______________________________________________
 
 ---
 
-© 김동균(현 김해수남고등학교 정보교사, 전 대구과학고등학교·대구SW마이스터고등학교 교사) · 수업·연수 목적의 비영리 활용 가능 · 소개 블로그: https://blog.naver.com/nabilera1/100020953719
+**저자 연락처**
 
-학습 자료: [위키독스 본문](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/03-10-2d-list.md) · PPT: [10-2d-list.pptx](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/10-2d-list.pptx)
+김동균(nabilera1@naver.com)  
+웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)  
+블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)
+
+학습 자료: [위키독스 본문](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/03-10-2d-list.md) · PPT: [10-2d-list.pptx](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/10-2d-list.pptx)

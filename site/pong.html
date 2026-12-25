@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>핑퐁 실험실 | 텍스트 게임 파이썬</title>
+<meta name="description" content="핑퐁의 속도와 충돌 원리를 실험하고 pygame 코드를 브라우저에서 실행하는 곳">
+<meta property="og:title" content="핑퐁 실험실 | 텍스트 게임 파이썬">
+<meta property="og:description" content="핑퐁의 속도와 충돌 원리를 실험하고 pygame 코드를 브라우저에서 실행하는 곳">
+<meta property="og:image" content="https://nabilera1.github.io/training_resource_python_1/assets/site-preview.png">
+<link rel="icon" href="../site/icon.svg" type="image/svg+xml">
+<script>(function(){var t;try{t=localStorage.getItem('textgame22-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../site/style.css">
+</head>
+<body data-root="../" data-page="pong">
+<main id="main" class="wrap">
+<div class="head"><h1>핑퐁 실험실</h1><p>위에서는 값을 바꾸며 원리를 살펴보고, 아래에서는 13~17차시의 pygame 코드를 그대로 실행합니다.</p></div>
+<section><h2>숫자를 바꾸면 게임이 어떻게 달라질까</h2>
+<div class="lab" style="margin-top:16px"><div><canvas class="court" id="court" width="800" height="500" tabindex="0" role="img" aria-label="핑퐁 원리 실험. 왼쪽 패들은 W와 S 또는 화면을 위아래로 끌어 움직이고, 오른쪽은 컴퓨터가 움직입니다."></canvas>
+<div class="bar" style="margin-top:14px"><button class="btn" id="go" type="button">시작</button><button class="btn line" id="one" type="button">한 프레임씩</button><label><input type="checkbox" id="see" checked> 속도와 충돌 상자 보기</label></div></div>
+<div><div class="sl" id="sl" style="margin-top:0"></div><div class="read" id="calc" aria-live="off"></div><p id="tip"></p><button class="text" id="copy" type="button">바꾼 값으로 constants.py 고치기</button></div></div></section>
+<section class="task"><h2>파이썬 코드로 실행하기</h2>
+<p>파일을 골라 고친 뒤 실행하세요. 처음 한 번은 파이썬과 pygame을 내려받느라 10초 넘게 걸릴 수 있습니다. 실행 화면을 누르면 키보드로 조작할 수 있습니다.</p>
+<div class="bar"><label>실행할 것 <select id="set"></select></label><button class="btn" id="run" type="button">실행하기</button><button class="btn line" id="stop" type="button" hidden>멈추기</button><button class="text" id="reset" type="button">처음 코드로</button></div>
+<div class="lab"><div><div class="tabsf" id="files"></div><div id="code"></div></div>
+<div><div class="stage"><canvas id="canvas" width="800" height="500" tabindex="0" aria-label="pygame 실행 화면"></canvas><div class="cover" id="cover">실행하기를 누르면 여기에 게임이 나옵니다</div></div>
+<div class="pad"><div><button type="button" data-key="w">W 위</button><button type="button" data-key="s">S 아래</button></div><div><button type="button" data-key="ArrowUp">↑ 위</button><button type="button" data-key="ArrowDown">↓ 아래</button></div></div>
+<p class="where">왼쪽 W / S, 오른쪽 ↑ / ↓, 다시 시작 R, 끝내기 Esc</p><div id="msg" aria-live="polite"></div></div></div></section>
+</main>
+<script src="../site/vendor/highlight.min.js"></script>
+<script src="../site/common.js"></script>
+<script src="../site/pong.js"></script>
+<script src="../site/pygame-run.js"></script>
+</body>
+</html>

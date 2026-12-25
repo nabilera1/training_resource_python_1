@@ -70,7 +70,7 @@ print(" ".join(speeds))
 
 **해설** `min(값, 최댓값)`으로 상한을 둡니다. 실수 계산은 오차가 생길 수 있으므로 출력할 때 `:.2f`로 자릿수를 맞춥니다.
 
-정답 코드 파일: [ch20_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch20_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch20_test1.py)
+정답 코드 파일: [ch20_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch20_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch20_test1.py)
 
 ## 코딩 테스트 2. 최고 기록 갱신 기록
 
@@ -89,7 +89,7 @@ print(f"갱신 {updated}회")
 
 **해설** 같은 점수(5 → 5)는 갱신이 아니므로 `>`를 씁니다. `>=`로 쓰면 갱신 횟수가 달라지는 **논리 오류**가 됩니다. 실제 게임에서는 best를 파일에서 읽고(load_best) 끝날 때 저장(save_best)합니다.
 
-정답 코드 파일: [ch20_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch20_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch20_test2.py)
+정답 코드 파일: [ch20_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch20_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch20_test2.py)
 
 ## 채점 포인트
 

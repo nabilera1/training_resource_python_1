@@ -88,7 +88,7 @@ diff = (choices.index(pick) - choices.index(cpu)) % 3
 2. 점수를 입력받아 90 이상 A, 80 이상 B, 70 이상 C, 60 이상 D, 나머지 E를 출력해 보세요.
 3. 위 판정 표에서 (나 - 컴퓨터) % 3 값이 맞는지 3칸 이상 직접 계산해 확인해 보세요.
 
-활동지: [ws03-decompose-if.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws03-decompose-if.md)
+활동지: [ws03-decompose-if.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws03-decompose-if.md)
 
 ## 확인 퀴즈
 
@@ -229,7 +229,7 @@ DOWN
 비김
 ```
 
-정답과 해설은 **[부록] 06-1-03. 3차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-03-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-03. 3차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-03-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -242,10 +242,10 @@ DOWN
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/01_updown_basic.py) |
-| 소스코드 `02_rps_basic.py` | [02_rps_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/02_rps_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/02_rps_basic.py) |
-| 학습용 PPT | [03-decompose-if.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/03-decompose-if.pptx) |
-| 학생 활동지 | [ws03-decompose-if.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws03-decompose-if.md) |
-| 코딩 테스트 1 정답 코드 | [ch03_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch03_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch03_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch03_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch03_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch03_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/01_updown_basic.py) |
+| 소스코드 `02_rps_basic.py` | [02_rps_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/02_rps_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/02_rps_basic.py) |
+| 학습용 PPT | [03-decompose-if.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/03-decompose-if.pptx) |
+| 학생 활동지 | [ws03-decompose-if.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws03-decompose-if.md) |
+| 코딩 테스트 1 정답 코드 | [ch03_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch03_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch03_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch03_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch03_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch03_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

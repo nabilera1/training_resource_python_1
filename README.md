@@ -1,5 +1,11 @@
 # (고등학교 정보)텍스트 게임 프로젝트 구현(Python)
 
+[![첫 화면에서 업다운 게임을 실행한 모습](assets/site-preview.png)](https://nabilera1.github.io/training_resource_python_1/)
+
+**수업 사이트: [https://nabilera1.github.io/training_resource_python_1/](https://nabilera1.github.io/training_resource_python_1/)**
+
+설치 없이 브라우저에서 텍스트 게임 18개와 핑퐁을 실행하고, 코딩 테스트 44문제를 채점할 수 있습니다. 사용법은 [브라우저 실습실 활용법](pages/06-8-browser-lab.md)에 있습니다.
+
 업다운·가위바위보·숫자 야구·행맨·던전 탈출 같은 **텍스트 게임**을 직접 분석하고 고쳐 보며 파이썬의 기초를 익히고, 마지막에는 **클래스로 만든 핑퐁(pygame) 게임**과 **나만의 게임 프로젝트**로 마무리하는 고등학교 「정보」 '알고리즘과 프로그래밍' 단원 수업 자료입니다. 22차시 동안 **문제 발견 → 문제 구조화 → 컴퓨팅 설계 → 구현 → 테스트 및 개선 → 공유·확장**의 6단계 문제 해결 모형을 따라갑니다. 모든 차시에 학습 목표, 핵심 코드 설명, 실습, 퀴즈, 코딩 테스트(정답·해설), 학생 활동지, 학습용 PPT가 있습니다.
 
 ## 대상과 구성
@@ -36,24 +42,27 @@
 ## 폴더 구조
 
 ```text
-python_lecture_game_pingpong/
+training_resource_python_1/
 ├── README.md            # 책 소개 (위키독스 책 요약)
 ├── TOC.md               # 위키독스 목차
 ├── pages/               # 위키독스 페이지 (차시별 본문, 정답·해설, 부록)
 ├── assets/              # 이미지
 ├── source/
 │   ├── text_games/      # 텍스트 게임 12개 (주석 포함)
-│   ├── pingpong/        # 핑퐁 게임 완성본 (main.py 실행) + steps/ 단계별 코드
+│   ├── extra_games/     # 더 만들어 볼 게임 6개 (자동 테스트 포함)
+│   ├── pingpong/        # 핑퐁 게임 완성본 (main.py 실행) + steps/ 단계별 코드 + pong_plus.py 확장판
 │   └── solutions/       # 차시별 코딩 테스트 정답 코드
 ├── worksheets/          # 차시별 학생 활동지 (md, 인쇄용 PDF)
 ├── slides/              # 차시별 학습용 PPT
-└── teacher/             # 교사용 평가 루브릭, 연수 가이드, 수업 모형 문서
+├── teacher/             # 교사용 평가 루브릭, 연수 가이드, 수업 모형 문서
+├── index.html, site/    # 수업 사이트 (md 원고를 바로 읽어서 보여 줌)
+└── tools/               # 원고를 고친 뒤 사이트 자료를 다시 만드는 도구
 ```
 
 ## 빠르게 시작하기
 
 ```bash
-# 전체 내려받기: https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip
+# 전체 내려받기: https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip
 cd source/text_games
 python 01_updown_basic.py
 
@@ -62,8 +71,8 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## 저작권과 이용
+## 저자 연락처
 
-- 김동균(현 김해수남고등학교 정보교사, 전 대구과학고등학교·대구SW마이스터고등학교 교사)
-- 수업·연수 목적의 비영리 활용을 환영합니다. 활용할 때는 출처를 밝혀 주세요.
-- 소개 블로그: [https://blog.naver.com/nabilera1/100020953719](https://blog.naver.com/nabilera1/100020953719)
+김동균(nabilera1@naver.com)  
+웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)  
+블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)

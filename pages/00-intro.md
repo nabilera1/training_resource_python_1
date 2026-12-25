@@ -23,11 +23,11 @@
 | 코딩 테스트 | 기본 1 + 도전 1, 예제 입출력 제공 (정답 코드는 부록·GitHub) |
 | 자료 내려받기 | 소스코드, PPT, 활동지 링크 |
 
-## 저자와 저작권
+## 저자 연락처
 
-- 김동균(현 김해수남고등학교 정보교사, 전 대구과학고등학교·대구SW마이스터고등학교 교사)
-- 수업·연수 목적의 비영리 활용을 환영합니다. 활용할 때는 출처를 밝혀 주세요.
-- 소개 블로그: [https://blog.naver.com/nabilera1/100020953719](https://blog.naver.com/nabilera1/100020953719)
+김동균(nabilera1@naver.com)  
+웹사이트 : [teacher.wikidocs.net](https://teacher.wikidocs.net/)  
+블로그 : [blog.naver.com/nabilera1](https://blog.naver.com/nabilera1)
 
 ## 읽는 순서
 

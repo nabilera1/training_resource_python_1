@@ -73,7 +73,7 @@ print(y, vy)
 
 **해설** 첫 예를 추적하면 10 → 4 → -2(위쪽 벽: y=0, vy=+6) → 6 입니다. 공의 bottom은 `y + size`이므로 아래쪽 벽 검사에 공 크기를 꼭 더해야 합니다.
 
-정답 코드 파일: [ch16_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch16_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch16_test1.py)
+정답 코드 파일: [ch16_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch16_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch16_test1.py)
 
 ## 코딩 테스트 2. 사각형 충돌 판정
 
@@ -90,7 +90,7 @@ for _ in range(int(input())):
 
 **해설** 부등호에 `=`를 넣지 않았기 때문에 변이 맞닿은 경우(10 = 10)는 False입니다. pygame의 colliderect도 같은 규칙입니다. 세 번째 예는 실제 왼쪽 패들과 공의 위치입니다.
 
-정답 코드 파일: [ch16_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch16_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch16_test2.py)
+정답 코드 파일: [ch16_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch16_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch16_test2.py)
 
 ## 채점 포인트
 

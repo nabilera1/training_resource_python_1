@@ -73,7 +73,7 @@ print(f"보완 항목: {avgs.index(min(avgs)) + 1}")
 
 **해설** 평가표는 '평가자 × 항목'의 2차원 리스트이고, 항목별 평균은 열의 평균입니다(10차시). `index(min(...))`은 가장 작은 값의 첫 위치를 찾습니다.
 
-정답 코드 파일: [ch22_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch22_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch22_test1.py)
+정답 코드 파일: [ch22_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch22_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch22_test1.py)
 
 ## 코딩 테스트 2. 리그 순위표
 
@@ -97,7 +97,7 @@ for team, p in sorted(points.items(), key=lambda x: (-x[1], x[0])):
 
 **해설** 딕셔너리로 팀별 승점을 누적하고, `sorted`의 `key`에 (-승점, 이름)을 주어 '승점 내림차순, 이름 오름차순'으로 정렬했습니다. `setdefault`는 키가 없을 때만 기본값을 넣습니다.
 
-정답 코드 파일: [ch22_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch22_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch22_test2.py)
+정답 코드 파일: [ch22_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch22_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch22_test2.py)
 
 ## 채점 포인트
 

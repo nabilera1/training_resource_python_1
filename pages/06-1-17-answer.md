@@ -87,7 +87,7 @@ print(f"{left} : {right}")
 
 **해설** Game.update의 첫 줄과 같은 아이디어입니다. 승자가 생긴 뒤의 기록(마지막 RR)은 무시되므로 5 : 2가 됩니다. None을 반환하는 함수를 if 조건에 바로 쓸 수 있습니다.
 
-정답 코드 파일: [ch17_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch17_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch17_test1.py)
+정답 코드 파일: [ch17_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch17_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch17_test1.py)
 
 ## 코딩 테스트 2. 점수판 배치 계산
 
@@ -100,7 +100,7 @@ print(W // 2 - c // 2)
 
 **해설** `W * 3 // 4`는 곱셈을 먼저 하고 몫을 구합니다(왼쪽부터 계산). `W // 4 * 3`과는 W가 4의 배수가 아닐 때 결과가 다를 수 있습니다.
 
-정답 코드 파일: [ch17_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch17_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch17_test2.py)
+정답 코드 파일: [ch17_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch17_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch17_test2.py)
 
 ## 채점 포인트
 

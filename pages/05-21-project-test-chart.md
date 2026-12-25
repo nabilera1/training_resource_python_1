@@ -70,7 +70,7 @@ pygame.draw.line(self.screen, GRAY, (SCREEN_WIDTH // 2, y), (SCREEN_WIDTH // 2, 
 2. 받은 버그 리포트로 코드를 고치고 회귀 테스트를 실행하세요.
 3. 리팩터링 체크리스트로 우리 코드를 점검하고, 최종 차트를 완성하세요.
 
-활동지: [ws21-project-test-chart.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws21-project-test-chart.md)
+활동지: [ws21-project-test-chart.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws21-project-test-chart.md)
 
 ## 확인 퀴즈
 
@@ -189,7 +189,7 @@ lee 78.3 C
 park 65.0 D
 ```
 
-정답과 해설은 **[부록] 06-1-21. 21차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-21-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-21. 21차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-21-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -202,9 +202,9 @@ park 65.0 D
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `11_updown_safe.py` | [11_updown_safe.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/11_updown_safe.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/11_updown_safe.py) |
-| 학습용 PPT | [21-project-test-chart.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/21-project-test-chart.pptx) |
-| 학생 활동지 | [ws21-project-test-chart.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws21-project-test-chart.md) |
-| 코딩 테스트 1 정답 코드 | [ch21_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch21_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch21_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch21_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch21_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch21_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `11_updown_safe.py` | [11_updown_safe.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/11_updown_safe.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/11_updown_safe.py) |
+| 학습용 PPT | [21-project-test-chart.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/21-project-test-chart.pptx) |
+| 학생 활동지 | [ws21-project-test-chart.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws21-project-test-chart.md) |
+| 코딩 테스트 1 정답 코드 | [ch21_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch21_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch21_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch21_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch21_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch21_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

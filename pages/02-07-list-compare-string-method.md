@@ -64,7 +64,7 @@ print(f"아이디: {user_id}, 도메인: {domain}")
 2. 입력 앞뒤에 공백이 있어도 정답으로 인정되도록 `strip()`을 추가해 보세요.
 3. IDLE에서는 스크롤을 올리면 숫자가 보이는 문제가 있습니다. 어떤 방법으로 개선할 수 있을지 모둠별로 아이디어를 내 보세요.
 
-활동지: [ws07-list-compare-string-method.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws07-list-compare-string-method.md)
+활동지: [ws07-list-compare-string-method.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws07-list-compare-string-method.md)
 
 ## 확인 퀴즈
 
@@ -184,7 +184,7 @@ hello
 올바른 이메일이 아닙니다
 ```
 
-정답과 해설은 **[부록] 06-1-07. 7차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-07-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-07. 7차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-07-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -197,9 +197,9 @@ hello
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `04_memory_basic.py` | [04_memory_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/04_memory_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/04_memory_basic.py) |
-| 학습용 PPT | [07-list-compare-string-method.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/07-list-compare-string-method.pptx) |
-| 학생 활동지 | [ws07-list-compare-string-method.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws07-list-compare-string-method.md) |
-| 코딩 테스트 1 정답 코드 | [ch07_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch07_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch07_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch07_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch07_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch07_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `04_memory_basic.py` | [04_memory_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/04_memory_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/04_memory_basic.py) |
+| 학습용 PPT | [07-list-compare-string-method.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/07-list-compare-string-method.pptx) |
+| 학생 활동지 | [ws07-list-compare-string-method.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws07-list-compare-string-method.md) |
+| 코딩 테스트 1 정답 코드 | [ch07_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch07_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch07_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch07_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch07_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch07_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

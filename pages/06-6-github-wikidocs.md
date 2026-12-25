@@ -20,8 +20,8 @@
 ## 처음 올리는 방법
 
 ```bash
-git clone https://github.com/nabilera1/python_lecture_game_pingpong.git
-cd python_lecture_game_pingpong
+git clone https://github.com/nabilera1/training_resource_python_1.git
+cd training_resource_python_1
 # 이 자료의 파일을 모두 복사한 뒤
 git add .
 git commit -m "텍스트 게임 파이썬 수업 자료 업로드"
@@ -34,4 +34,4 @@ push하면 웹훅이 위키독스에 동기화합니다. 위키독스가 자동�
 
 - 소스코드·PPT·활동지 링크는 위키독스에서도 동작하도록 **깃허브 절대 주소**를 사용했습니다.
 - 기본 브랜치를 `main`으로 가정했습니다. 다른 이름이면 링크의 `/main/`을 바꿔야 합니다.
-- 저장소 주소: https://github.com/nabilera1/python_lecture_game_pingpong
+- 저장소 주소: https://github.com/nabilera1/training_resource_python_1

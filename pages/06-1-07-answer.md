@@ -66,7 +66,7 @@ print("정답" if shown == typed else "오답")
 
 **해설** 양쪽 모두 같은 방식으로 정리(정규화)한 뒤 비교해야 공정한 판정이 됩니다.
 
-정답 코드 파일: [ch07_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch07_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch07_test1.py)
+정답 코드 파일: [ch07_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch07_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch07_test1.py)
 
 ## 코딩 테스트 2. 이메일 아이디와 도메인 분리
 
@@ -81,7 +81,7 @@ else:
 
 **해설** find의 결과가 -1인지 먼저 검사하는 것이 예외 처리의 시작입니다. -1을 검사하지 않으면 `email[:-1]`처럼 엉뚱한 결과가 나옵니다.
 
-정답 코드 파일: [ch07_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch07_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch07_test2.py)
+정답 코드 파일: [ch07_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch07_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch07_test2.py)
 
 ## 채점 포인트
 

@@ -73,7 +73,7 @@ print(*col_sums)
 
 **해설** 행의 합은 `sum(row)`로 바로 구하지만, 열의 합은 바깥 반복을 열(c), 안쪽 반복을 행(r)으로 바꿔 `grid[r][c]`를 더합니다. `print(*리스트)`는 값을 공백으로 구분해 출력합니다.
 
-정답 코드 파일: [ch10_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch10_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch10_test1.py)
+정답 코드 파일: [ch10_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch10_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch10_test1.py)
 
 ## 코딩 테스트 2. 지도에서 몬스터 찾기
 
@@ -95,7 +95,7 @@ for r, c in monsters:
 
 **해설** 문자열 리스트도 `grid[r][c]`로 2차원처럼 접근할 수 있습니다. 위치는 바꿀 일이 없으므로 튜플 `(r, c)`로 저장했습니다.
 
-정답 코드 파일: [ch10_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch10_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch10_test2.py)
+정답 코드 파일: [ch10_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch10_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch10_test2.py)
 
 ## 채점 포인트
 

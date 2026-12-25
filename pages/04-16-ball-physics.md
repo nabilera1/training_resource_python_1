@@ -88,7 +88,7 @@ def bounce_paddle(self, paddle):
 2. `ball.py`의 `bounce_paddle`에서 밀어내기 코드 두 줄을 주석 처리하고 무슨 일이 생기는지 관찰하세요.
 3. 패들의 어느 부분에 맞았는지(위·가운데·아래)에 따라 vy를 바꾸는 아이디어를 설계해 보세요.
 
-활동지: [ws16-ball-physics.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws16-ball-physics.md)
+활동지: [ws16-ball-physics.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws16-ball-physics.md)
 
 ## 확인 퀴즈
 
@@ -186,7 +186,7 @@ def bounce_paddle(self, paddle):
 충돌
 ```
 
-정답과 해설은 **[부록] 06-1-16. 16차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-16-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-16. 16차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-16-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -199,10 +199,10 @@ def bounce_paddle(self, paddle):
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `step3_ball_bounce.py` | [step3_ball_bounce.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/steps/step3_ball_bounce.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/steps/step3_ball_bounce.py) |
-| 소스코드 `ball.py` | [ball.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/ball.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/ball.py) |
-| 학습용 PPT | [16-ball-physics.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/16-ball-physics.pptx) |
-| 학생 활동지 | [ws16-ball-physics.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws16-ball-physics.md) |
-| 코딩 테스트 1 정답 코드 | [ch16_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch16_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch16_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch16_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch16_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch16_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `step3_ball_bounce.py` | [step3_ball_bounce.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/steps/step3_ball_bounce.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/steps/step3_ball_bounce.py) |
+| 소스코드 `ball.py` | [ball.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/ball.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/ball.py) |
+| 학습용 PPT | [16-ball-physics.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/16-ball-physics.pptx) |
+| 학생 활동지 | [ws16-ball-physics.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws16-ball-physics.md) |
+| 코딩 테스트 1 정답 코드 | [ch16_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch16_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch16_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch16_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch16_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch16_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

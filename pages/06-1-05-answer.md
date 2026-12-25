@@ -67,7 +67,7 @@ print(f"{sum(scores) / len(scores):.1f}")
 
 **해설** 리스트에는 `max`, `min`, `sum`, `len` 함수를 바로 쓸 수 있습니다. `:.1f`는 소수 첫째 자리까지 표시하는 형식 지정입니다.
 
-정답 코드 파일: [ch05_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch05_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch05_test1.py)
+정답 코드 파일: [ch05_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch05_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch05_test1.py)
 
 ## 코딩 테스트 2. 가위바위보 전적 계산
 
@@ -84,7 +84,7 @@ print(f"{result[1]}승 {result[2]}패 {result[0]}무")
 
 **해설** diff 값(0, 1, 2)을 그대로 리스트 인덱스로 사용하면 if 문 없이 개수를 셀 수 있습니다. `for _ in range(n)`은 n번 반복합니다(다음 차시).
 
-정답 코드 파일: [ch05_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch05_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch05_test2.py)
+정답 코드 파일: [ch05_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch05_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch05_test2.py)
 
 ## 채점 포인트
 

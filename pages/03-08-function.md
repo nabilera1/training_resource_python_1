@@ -229,7 +229,7 @@ if __name__ == "__main__":
     main()
 ```
 
-파일 받기: [05_updown_func.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/05_updown_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/05_updown_func.py)
+파일 받기: [05_updown_func.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/05_updown_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/05_updown_func.py)
 
 ### 07_memory_func.py
 
@@ -287,7 +287,7 @@ if __name__ == "__main__":
     main()
 ```
 
-파일 받기: [07_memory_func.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/07_memory_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/07_memory_func.py)
+파일 받기: [07_memory_func.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/07_memory_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/07_memory_func.py)
 
 ## 실습 활동
 
@@ -295,7 +295,7 @@ if __name__ == "__main__":
 2. `play()`에 매개변수 `max_chance=7`을 추가해 난이도(쉬움 10회, 어려움 5회)를 고를 수 있게 해 보세요.
 3. 기억력 게임의 `show_sequence(seq, base)`를 이용해 난이도 선택 기능을 추가해 보세요.
 
-활동지: [ws08-function.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws08-function.md)
+활동지: [ws08-function.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws08-function.md)
 
 ## 확인 퀴즈
 
@@ -398,7 +398,7 @@ True
 False
 ```
 
-정답과 해설은 **[부록] 06-1-08. 8차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-08-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-08. 8차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-08-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -411,10 +411,10 @@ False
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `05_updown_func.py` | [05_updown_func.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/05_updown_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/05_updown_func.py) |
-| 소스코드 `07_memory_func.py` | [07_memory_func.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/07_memory_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/07_memory_func.py) |
-| 학습용 PPT | [08-function.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/08-function.pptx) |
-| 학생 활동지 | [ws08-function.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws08-function.md) |
-| 코딩 테스트 1 정답 코드 | [ch08_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch08_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch08_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch08_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch08_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch08_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `05_updown_func.py` | [05_updown_func.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/05_updown_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/05_updown_func.py) |
+| 소스코드 `07_memory_func.py` | [07_memory_func.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/07_memory_func.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/07_memory_func.py) |
+| 학습용 PPT | [08-function.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/08-function.pptx) |
+| 학생 활동지 | [ws08-function.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws08-function.md) |
+| 코딩 테스트 1 정답 코드 | [ch08_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch08_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch08_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch08_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch08_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch08_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

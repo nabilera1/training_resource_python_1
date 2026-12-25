@@ -113,7 +113,7 @@ from constants import SCREEN_WIDTH, BALL_SPEED
 2. 핑퐁 게임 폴더를 내려받아 `pip install pygame` 후 `python main.py`로 실행해 보세요.
 3. `constants.py`에서 `PADDLE_HEIGHT`, `BALL_SPEED`, `WIN_SCORE`를 바꿔 보고 게임이 어떻게 달라지는지 기록하세요.
 
-활동지: [ws13-class-object.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws13-class-object.md)
+활동지: [ws13-class-object.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws13-class-object.md)
 
 ## 확인 퀴즈
 
@@ -230,7 +230,7 @@ B 1
 무승부
 ```
 
-정답과 해설은 **[부록] 06-1-13. 13차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-13-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-13. 13차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-13-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -243,11 +243,11 @@ B 1
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `paddle.py` | [paddle.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/paddle.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/paddle.py) |
-| 소스코드 `constants.py` | [constants.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/pingpong/constants.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/pingpong/constants.py) |
-| 소스코드 `10_dungeon.py` | [10_dungeon.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/10_dungeon.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/10_dungeon.py) |
-| 학습용 PPT | [13-class-object.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/13-class-object.pptx) |
-| 학생 활동지 | [ws13-class-object.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws13-class-object.md) |
-| 코딩 테스트 1 정답 코드 | [ch13_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch13_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch13_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch13_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch13_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch13_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `paddle.py` | [paddle.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/paddle.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/paddle.py) |
+| 소스코드 `constants.py` | [constants.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/pingpong/constants.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/pingpong/constants.py) |
+| 소스코드 `10_dungeon.py` | [10_dungeon.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/10_dungeon.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/10_dungeon.py) |
+| 학습용 PPT | [13-class-object.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/13-class-object.pptx) |
+| 학생 활동지 | [ws13-class-object.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws13-class-object.md) |
+| 코딩 테스트 1 정답 코드 | [ch13_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch13_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch13_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch13_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch13_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch13_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |

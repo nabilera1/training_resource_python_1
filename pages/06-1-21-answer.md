@@ -70,7 +70,7 @@ else:
 
 **해설** `>`는 W점을 '넘어야' 승리이므로 5점이 되어도 승리하지 않는 **경계값 논리 오류**입니다. 경계값(정확히 5점) 테스트 케이스가 있었다면 바로 발견했을 것입니다.
 
-정답 코드 파일: [ch21_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch21_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch21_test1.py)
+정답 코드 파일: [ch21_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch21_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch21_test1.py)
 
 ## 코딩 테스트 2. 중복 코드 함수로 묶기
 
@@ -92,7 +92,7 @@ for _ in range(3):
 
 **해설** `name, *scores = ...`는 첫 값은 name에, 나머지는 리스트 scores에 담습니다. 세 학생에게 같은 등급 코드를 복사해 붙이는 대신 함수 하나를 세 번 호출합니다.
 
-정답 코드 파일: [ch21_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch21_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch21_test2.py)
+정답 코드 파일: [ch21_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch21_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch21_test2.py)
 
 ## 채점 포인트
 

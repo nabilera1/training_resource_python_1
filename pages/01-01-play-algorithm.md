@@ -89,7 +89,7 @@ else:
 2. 업다운 게임을 3번 해 보고, 가장 적은 횟수로 맞히는 **나만의 전략**을 한 문장으로 적어 보세요.
 3. 세 게임에 공통으로 쓰인 요소(반복, 조건, 기록 등)를 찾아 활동지에 적어 보세요.
 
-활동지: [ws01-play-algorithm.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws01-play-algorithm.md)
+활동지: [ws01-play-algorithm.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws01-play-algorithm.md)
 
 ## 확인 퀴즈
 
@@ -184,7 +184,7 @@ Alex
 Alex님, 게임을 시작합니다!
 ```
 
-정답과 해설은 **[부록] 06-1-01. 1차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/pages/06-1-01-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
+정답과 해설은 **[부록] 06-1-01. 1차시 정답과 해설** 페이지([GitHub에서 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/pages/06-1-01-answer.md))에 있습니다. 먼저 스스로 풀어 본 뒤 확인하세요.
 
 ## 정리
 
@@ -196,11 +196,11 @@ Alex님, 게임을 시작합니다!
 
 | 자료 | 링크 |
 | --- | --- |
-| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/01_updown_basic.py) |
-| 소스코드 `02_rps_basic.py` | [02_rps_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/02_rps_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/02_rps_basic.py) |
-| 소스코드 `04_memory_basic.py` | [04_memory_basic.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/text_games/04_memory_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/text_games/04_memory_basic.py) |
-| 학습용 PPT | [01-play-algorithm.pptx 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/raw/main/slides/01-play-algorithm.pptx) |
-| 학생 활동지 | [ws01-play-algorithm.md](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/worksheets/ws01-play-algorithm.md) |
-| 코딩 테스트 1 정답 코드 | [ch01_test1.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch01_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch01_test1.py) |
-| 코딩 테스트 2 정답 코드 | [ch01_test2.py 보기](https://github.com/nabilera1/python_lecture_game_pingpong/blob/main/source/solutions/ch01_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/python_lecture_game_pingpong/main/source/solutions/ch01_test2.py) |
-| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/python_lecture_game_pingpong/archive/refs/heads/main.zip) |
+| 소스코드 `01_updown_basic.py` | [01_updown_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/01_updown_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/01_updown_basic.py) |
+| 소스코드 `02_rps_basic.py` | [02_rps_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/02_rps_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/02_rps_basic.py) |
+| 소스코드 `04_memory_basic.py` | [04_memory_basic.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/text_games/04_memory_basic.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/text_games/04_memory_basic.py) |
+| 학습용 PPT | [01-play-algorithm.pptx 내려받기](https://github.com/nabilera1/training_resource_python_1/raw/main/slides/01-play-algorithm.pptx) |
+| 학생 활동지 | [ws01-play-algorithm.md](https://github.com/nabilera1/training_resource_python_1/blob/main/worksheets/ws01-play-algorithm.md) |
+| 코딩 테스트 1 정답 코드 | [ch01_test1.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch01_test1.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch01_test1.py) |
+| 코딩 테스트 2 정답 코드 | [ch01_test2.py 보기](https://github.com/nabilera1/training_resource_python_1/blob/main/source/solutions/ch01_test2.py) · [내려받기(Raw)](https://raw.githubusercontent.com/nabilera1/training_resource_python_1/main/source/solutions/ch01_test2.py) |
+| 전체 자료 한 번에 | [ZIP 내려받기](https://github.com/nabilera1/training_resource_python_1/archive/refs/heads/main.zip) |
